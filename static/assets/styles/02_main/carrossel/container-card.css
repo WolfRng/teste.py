@@ -1,0 +1,42 @@
+.container-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none;
+    padding: 1em;
+    background-color: var(--branco);
+    border: 1px solid rgb(190, 190, 190);
+    border-radius: 1em;
+    background-color: rgb(238, 233, 233);
+    height: 180;
+    
+}
+
+.img__produto{
+    border-radius: 1em;
+}
+
+.container__titulo-produto{
+    font-family: var(--fonte--principal);
+    color: black;
+    font-weight: 600;
+   
+    
+}
+
+.container__preco {
+    background-color: black;
+    padding: 0.5em;
+    border-radius: 0.5em;
+    color: white;
+    font-family: var(--fonte--principal);
+    font-weight: 600;
+    
+}
+
+.container__link {
+    text-decoration: none;
+    border-radius: 1em;
+
+}

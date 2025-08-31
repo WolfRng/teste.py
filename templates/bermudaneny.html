@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="../../styles/principal.css">
+    <title>BrKaHeLe Styles</title>
+</head>
+
+<body class="roupas">
+    <header class="cabecalho">
+        <div>
+            
+            <a href="../../../../index.html"><img class="logo--cabecalho" src="../../img/BRKAHELElogocomposta.png" width="90" alt="logo"></a>
+        </div>
+        <div class="cabecalho__links">
+            <a class="carrinho" href="">Carrinho</a>
+            <a href="">
+                <img class="logo--usuario" src="../../img/VETORUSUARIO.png" width="50" alt="foto_usuario">
+            </a>
+        </div>
+    </header>
+
+    <main class="conteudo">
+
+        <section class="conteudo__produto">
+            <div>
+                <img class="produto__imagem" src="../../img/NEWERAbermuda.webp" width="400" alt="foto__produto">
+            </div>
+            <div class="produto__descricao">
+                <h2 class="produto__titulo">Bermuda NEW ERA Performance MLB New York</h2>
+                <p class="produto__preco">369,90</p>
+                <p class="produto__detalhes">Detalhes do produto: Lorem ipsum dolor sit amet consectetur <br> adipisicing
+                    elit. Quisquam, quod.
+                </p>
+                <div class="produto__botoes">
+                    <button class="produto__botao-comprar">Comprar</button>
+                    <button class="produto__botao-adicionar">Adicionar ao Carrinho</button>
+                </div>
+                <div class="produto__tamanhos">
+                    <p>Selecione o tamanho:</p>
+                    <input class="produto__checkbox" type="checkbox">PP
+                    <input class="produto__checkbox" type="checkbox">P
+                    <input class="produto__checkbox" type="checkbox">M
+                    <input class="produto__checkbox" type="checkbox">G
+                </div>
+            </div>
+        </section>
+
+        <section class="carrossel">
+            <h2 class="carrossel__titulo">Diversos:</h2>
+            <!-- Slider main container -->
+            <div class="swiper">
+                <!-- Additional required wrapper -->
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+                <div class="swiper-wrapper">
+                    <!-- Slides -->
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href=""><img class="img__produto"  src="../../img/ALLstarchucktaylor.webp" width="147" class="img__produto" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Tênis Converse Chuck Taylor All Star Hi Bege</p>
+                                    <p class="container__preco">387,90</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href=""><img width="147" class="img__produto"  src="../../img/NIKEairforce1.avif" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Tênis Nike Air Force 1 Flyease Masculino</p>
+                                    <p class="container__preco">759,00</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href=""><img width="147" class="img__produto"  src="../../img/CROCSclassicbright.webp" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Crocs classic bright cobalt Bright Cobalt</p>
+                                    <p class="container__preco">279,00</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href=""><img width="147" class="img__produto"  src="../../img/MIZUNOtenis.webp" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Tênis de Corrida Mizuno Esperunzer 2 </p>
+                                    <p class="container__preco">279,00</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href=""><img width="147" class="img__produto"  src="../../img/FLAMWNGOcamisa.webp" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Camisa 3 CR Flamengo 23/24 Infantil Adidas</p>
+                                    <p class="container__preco">199,99</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href=""><img width="147" class="img__produto"  src="../../img/OLYMPIKUStenisroxo.webp" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Tênis Olympikus Nyx Feminino - Roxo</p>
+                                    <p class="container__preco">169,99</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    
+                </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2025 - Loja de Roupas</p>
+        <p>Todos os direitos reservados</p>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    const swiper = new Swiper('.swiper', {
+        speed: 400,
+        spaceBetween: 100,
+        slidesPerView: 5,
+    });
+</script>
+
+</html>

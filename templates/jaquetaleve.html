@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="../../styles/principal.css">
+    <title>BrKaHeLe Styles</title>
+</head>
+
+<body class="roupas">
+    <header class="cabecalho">
+        <div>
+            
+            <a href="../../../../index.html"><img class="logo--cabecalho" src="../../img/BRKAHELElogocomposta.png" width="90" alt="logo"></a>
+        </div>
+        <div class="cabecalho__links">
+            <a class="carrinho" href="">Carrinho</a>
+            <a href="">
+                <img class="logo--usuario" src="../../img/VETORUSUARIO.png" width="50" alt="foto_usuario">
+            </a>
+        </div>
+    </header>
+
+    <main class="conteudo">
+
+        <section class="conteudo__produto">
+            <div>
+                <img class="produto__imagem" src="../../img/LACOSTEjaquetaleve.avif" width="400" alt="foto__produto">
+            </div>
+            <div class="produto__descricao">
+                <h2 class="produto__titulo">Jaqueta Leve em Poliamida com Touca</h2>
+                <p class="produto__preco">1379,00</p>
+                <p class="produto__detalhes">Detalhes do produto: Lorem ipsum dolor sit amet consectetur <br> adipisicing
+                    elit. Quisquam, quod.
+                </p>
+                <div class="produto__botoes">
+                    <button class="produto__botao-comprar">Comprar</button>
+                    <button class="produto__botao-adicionar">Adicionar ao Carrinho</button>
+                </div>
+                <div class="produto__tamanhos">
+                    <p>Selecione o tamanho:</p>
+                    <input class="produto__checkbox" type="checkbox">PP
+                    <input class="produto__checkbox" type="checkbox">P
+                    <input class="produto__checkbox" type="checkbox">M
+                    <input class="produto__checkbox" type="checkbox">G
+                </div>
+            </div>
+        </section>
+
+        <section class="carrossel">
+            <h2 class="carrossel__titulo">Calças && Bermudas:</h2>
+            <!-- Slider main container -->
+            <div class="swiper">
+                <!-- Additional required wrapper -->
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+                <div class="swiper-wrapper">
+                    <!-- Slides -->
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href="./shortshigh.html"><img width="147" class="img__produto"  src="../../img/HIGHshortsnavy.webp" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">SHORTS HIGH COLOR BLOCK NAVY</p>
+                                    <p class="container__preco">389,00</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href="./bermudaneny.html"><img width="131" class="img__produto"  src="../../img/NEWERAbermuda.webp" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Bermuda NER ERA Performance MLB New York</p>
+                                    <p class="container__preco">369,90</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href="./bermudanep.html"><img width="147" class="img__produto"  src="../../img/NEWERAbermudaperformance.webp" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Bermuda New Era Performance Branded All Core</p>
+                                    <p class="container__preco">208,90</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href="./bermudabaggy.html"><img width="140" class="img__produto"  src="../../img/bermudabaggy.webp" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Bermuda Baggy em Sarja  Bege</p>
+                                    <p class="container__preco">89,90</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href="./bermudareta.html"><img width="140" class="img__produto"  src="../../img/bermudaretabasica.webp" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Bermuda Reta Basica Em Sarja</p>
+                                    <p class="container__preco">119,90</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container-card"><a class="container__link" href="./bermudaskater.html"><img width="125" class="img__produto"  src="../../img/bermudaskater.webp" alt="image">
+                                <div class="container__descricao-produto">
+                                    <p class="container__titulo-produto">Bermuda Skater Em Jeans Com Bolsos Cargo</p>
+                                    <p class="container__preco">179,90</p>
+                                </div>
+                            </a></div>
+                    </div>
+                    
+                </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2025 - Loja de Roupas</p>
+        <p>Todos os direitos reservados</p>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    const swiper = new Swiper('.swiper', {
+        speed: 400,
+        spaceBetween: 100,
+        slidesPerView: 5,
+    });
+</script>
+
+</html>

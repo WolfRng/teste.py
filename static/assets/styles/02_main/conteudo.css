@@ -1,0 +1,6 @@
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 4em;
+    padding: 1em;
+}

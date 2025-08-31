@@ -1,0 +1,6 @@
+.rodape {
+    text-align: center;
+    padding: 1em;
+    font-family: var(--fonte--principal);
+    font-weight: 600;
+}

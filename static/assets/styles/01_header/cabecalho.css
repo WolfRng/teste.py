@@ -1,0 +1,24 @@
+.logo--cabecalho {
+    margin-top: -2em;
+}
+
+.logo--usuario{
+    margin-top: -1em;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    padding: 3em 3em 1em;
+}
+.cabecalho__links {
+    display: flex;
+    gap: 1em;
+    font-family: var(--fonte--principal);
+    font-weight: 600;
+}
+
+.carrinho {
+    color: black;
+    
+}

@@ -1,0 +1,38 @@
+.img__principal {
+    border: black;
+    border-radius: 1em;
+}
+
+
+
+.carrossel__titulo {
+    text-align: left;
+    /* Alinha o texto do título ao centro */
+    font-size: 1.3em;
+    /* Define o tamanho da fonte do título */
+    font-weight: 700;
+    /* Define a espessura da fonte (negrito) */
+    padding: 1em;
+    /* Adiciona preenchimento ao redor do texto (topo, laterais, inferior) */
+    font-family: var(--fonte--principal);
+}
+
+.swiper-slide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.swiper-pagination {
+    position: initial;
+    /* Redefine a propriedade 'position' para seu valor padrão (geralmente 'static') */
+    padding: 0.5em 0;
+    /* Adiciona preenchimento ao redor da paginação (topo, laterais, inferior) */
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    display: none;
+    /* Oculta os botões de navegação (anterior/próximo) */
+}

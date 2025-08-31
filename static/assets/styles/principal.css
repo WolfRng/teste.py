@@ -1,0 +1,24 @@
+@import url(./01_header/cabecalho.css);
+@import url(./02_main/conteudo.css);
+@import url(./02_main/carrossel/carrossel.css);
+@import url(./02_main/carrossel/container-card.css);
+@import url(./03_footer/rodape.css);
+@import url(./02_main/produto.css);
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+:root {
+    --fonte--principal: "Montserrat", sans-serif;
+    --fonte--secundaria: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.body{}
+
+.roupas {
+    
+}
+a{
+    text-decoration: none;
+}

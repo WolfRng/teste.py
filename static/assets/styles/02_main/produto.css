@@ -1,0 +1,114 @@
+/* checked: serve para estilizar os elementos quando estão selecionados */
+/* hover: serve para estilizar os elementos quando o mouse está sobre eles */
+
+.conteudo__produto {
+    display: flex;
+    justify-content: space-between;
+    gap: em;
+    padding: 4em;
+    border: 1px solid rgb(180, 180, 180);
+    border-radius: 1em;
+    align-items: center;
+    margin: 0 3em;
+    background-color: rgb(219, 219, 230);
+}
+
+.produto__imagem {
+    border: 1px solid rgb(216, 216, 216);
+    border-radius: 1em;
+}
+
+.produto__descricao {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+    border: 1px solid black;
+    border-radius: 1em;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.produto__titulo {
+    font-family: var(--fonte--principal);
+    font-size: 600;
+}
+
+.produto__preco {
+    background-color: black;
+    padding: 1.3em;
+    border-radius: 1em;
+    color: white;
+    font-family: var(--fonte--principal);
+    font-weight: 700;
+    
+}
+
+.produto__detalhes {
+    font-family: var(--fonte--secundaria);
+    font-size: 500;
+    color: black;
+    text-align: center;
+    
+}
+
+.produto__botoes {
+    display: flex;
+    gap: 2em;
+}
+
+.produto__botao-comprar {
+    border-radius: 1em;
+    background-color: black;
+    color: white;
+    font-family: var(--fonte--secundaria);
+    font-size: 500;
+    padding: 1em;
+}
+
+.produto__botao-comprar:checked {
+    
+}
+
+.produto__botao-comprar:hover {
+    cursor: pointer;
+}
+
+.produto__botao-adicionar {
+    border-radius: 1em;
+    background-color: black;
+    color: white;
+    font-family: var(--fonte--secundaria);
+    font-size: 500;
+    padding: 1em;
+}
+
+.produto__botao-adicionar:checked {}
+
+.produto__botao-adicionar:hover {
+    cursor: pointer;
+}
+
+.produto__tamanhos {
+    display: flex;
+    gap: 1em;
+    border-radius: 1em;
+    font-family: var(--fonte--secundaria);
+    align-items: center;
+    justify-content: center;
+}
+
+.tamanhos {
+    margin-top: em;
+}
+
+.produto__checkbox {
+
+}
+
+.produto__checkbox:checked {}
+
+.produto__checkbox:hover {
+    cursor: pointer;
+}
